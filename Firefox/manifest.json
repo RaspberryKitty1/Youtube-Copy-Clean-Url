@@ -25,7 +25,12 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "youtube-link-cleaner-1e2f3d4c-5b6a-7890-1234-56789abcdef0@myextensions.com"
+      "id": "youtube-link-cleaner-1e2f3d4c-5b6a-7890-1234-56789abcdef0@myextensions.com",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
     }
   }
 }
